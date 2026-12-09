@@ -1,8 +1,11 @@
-# VLSI Learning
+#VLSI-LEARNING
 
-#About
-This repositry documents my learning journey in VLSI
+#Welcome to my Respositry for VLSI-Learning
+I'm Rohan N currently in 3rd year ECE...
+
+My projects, works, documents completed works in VLSI sessions would be found here.
+ 
+Tools using: Ubuntu
 
 
-## Purpose
-To learn, implement, and showcase my knowledge of VLSI and Digital Design.
+
